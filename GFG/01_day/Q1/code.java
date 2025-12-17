@@ -18,3 +18,18 @@ public class code
         obj.printArray(arr);
     }
 }
+
+// ⚠️ Small Tip (Not mandatory, just knowledge)
+
+// Sometimes people worry about the extra space at the end, but:
+
+// GFG allows it
+
+// So your solution is completely fine
+
+// If you ever want to avoid extra space (optional):
+
+// for(int i = 0; i < arr.length; i++) {
+//     if(i > 0) System.out.print(" ");
+//     System.out.print(arr[i]);
+// }
